@@ -17,7 +17,7 @@ html {
 
 body {
   font-size: 1.6rem;
-  font-family: "Tahoma";
+  font-family: "Vazir";
   background-color: var(--bg-color);
   margin: 0;
 }
@@ -56,7 +56,7 @@ a {
   justify-content: space-between;
 }
 .header__title {
-  font-size: 4rem;
+  font-size: 6rem;
   color: var(--primary-color);
 }
 .header-menu {
@@ -77,6 +77,7 @@ a {
 .header-menu__link--active {
   border-bottom: 0.2rem solid var(--primary-color);
   padding-bottom: 0.8rem;
+  color: var(--primary-color);
 }
 .header__link {
   background-color: var(--secondary-color);
@@ -89,24 +90,4 @@ a {
   background-color: transparent;
   color: var(--secondary-color);
   border: 0.2rem solid var(--secondary-color);
-}
-
-/* Hero */
-
-.main {
-}
-.hero {
-  text-align: center;
-  margin-top: 6rem;
-}
-.hero__title {
-  font-family: "Vazir Bold";
-  color: var(--secondary-color);
-  max-width: 59rem;
-  font-size: 6rem;
-  margin: 0 auto;
-}
-.hero__caption {
-}
-.hero__link {
 }
