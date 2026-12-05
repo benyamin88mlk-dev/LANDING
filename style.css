@@ -1,0 +1,92 @@
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-color: #faf9f7;
+  --primary-color: #2456d9;
+  --secondary-color: #14274e;
+}
+
+html {
+  font-size: 10px;
+}
+
+body {
+  font-size: 1.6rem;
+  font-family: "Tahoma";
+  background-color: var(--bg-color);
+  margin: 0;
+}
+
+@font-face {
+  font-family: "Tahoma";
+  src: url(Fonts/tahoma.ttf);
+}
+@font-face {
+  font-family: "Tahoma Bold";
+  src: url(Fonts/tahomabd.ttf);
+}
+
+.container {
+  width: 80%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+  position: relative;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Header */
+
+.header {
+  font-family: "Tahoma Bold";
+  box-shadow: 0 0 2rem rgba(0, 0, 0, 30%);
+}
+.header-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header__title {
+  font-size: 4rem;
+  color: var(--primary-color);
+}
+.header-menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 5rem;
+}
+.header-menu__item {
+}
+.header-menu__link {
+  color: #000;
+  transition: all 150ms ease-in;
+}
+.header-menu__link:hover {
+  color: var(--primary-color);
+}
+.header-menu__link--active {
+  border-bottom: 0.2rem solid var(--primary-color);
+  padding-bottom: 0.3rem;
+}
+.header__link {
+  background-color: var(--secondary-color);
+  color: #fff;
+  border-radius: 3rem;
+  padding: 1.5rem 2rem;
+  transition: all 120ms ease-in;
+}
+.header__link:hover {
+  background-color: transparent;
+  color: var(--secondary-color);
+  border: 0.2rem solid var(--secondary-color);
+}
