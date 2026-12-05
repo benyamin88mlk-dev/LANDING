@@ -210,3 +210,45 @@ a {
   right: 0;
   height: 30rem;
 }
+
+/* Footer */
+
+.footer {
+  background-color: var(--secondary-color);
+  color: #fff;
+}
+.footer-wrapper {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 3rem;
+}
+.footer-content {
+}
+.footer-content--border {
+  border-right: 0.2rem solid #fff;
+  padding-right: 3rem;
+}
+.footer__title {
+  font-size: 6rem;
+  margin: 0;
+}
+
+.footer__caption {
+}
+.footer-link__title,
+.footer-contact__title {
+  font-size: 2rem;
+  margin: 0;
+}
+.footer-link__title {
+  margin-bottom: 1.2rem;
+}
+.footer-link__item {
+  color: #fff;
+  display: block;
+  margin-bottom: 1rem;
+}
+.footer-contact__title {
+}
+.footer-contact__ways {
+}
