@@ -49,11 +49,18 @@ a {
 .header {
   font-family: "Vazir Bold";
   box-shadow: 0 0 2rem rgba(0, 0, 0, 30%);
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 100;
+  background-color: var(--bg-color);
 }
 .header-wrapper {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  height: 12rem;
 }
 .header__title {
   font-size: 6rem;
@@ -72,11 +79,6 @@ a {
   transition: all 150ms ease-in;
 }
 .header-menu__link:hover {
-  color: var(--primary-color);
-}
-.header-menu__link--active {
-  border-bottom: 0.2rem solid var(--primary-color);
-  padding-bottom: 0.8rem;
   color: var(--primary-color);
 }
 .header__link {
@@ -98,7 +100,7 @@ a {
 }
 .hero {
   display: flex;
-  margin-top: 6rem;
+  margin-top: 20rem;
   align-items: center;
   justify-content: space-between;
   gap: 10rem;
@@ -133,4 +135,49 @@ a {
 .hero__banner {
   width: 90rem;
   border-radius: 3rem;
+}
+
+/* ُServices */
+
+.services {
+  text-align: center;
+  margin-top: 10rem;
+}
+.services__title {
+  font-size: 3rem;
+  font-family: "Vazir Bold";
+  text-align: center;
+  color: var(--secondary-color);
+}
+.services-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 5rem;
+}
+.service {
+  /* border: 1px solid red; */
+  box-shadow: 0 0 2rem rgba(0, 0, 0, 30%);
+  border-radius: 2rem;
+  padding: 4rem 6rem;
+}
+.service-icon__box {
+  background-color: rgb(118, 198, 233);
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 10rem;
+  margin: 0 auto;
+  height: 10rem;
+}
+.service__title {
+  font-size: 2.6rem;
+  font-family: "Vazir Bold";
+  color: var(--secondary-color);
+  margin: 0;
+  margin-top: 2rem;
+}
+.service__caption {
+  max-width: 21rem;
 }
