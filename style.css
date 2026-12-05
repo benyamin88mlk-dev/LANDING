@@ -23,12 +23,12 @@ body {
 }
 
 @font-face {
-  font-family: "Tahoma";
-  src: url(Fonts/tahoma.ttf);
+  font-family: "Vazir";
+  src: url(Fonts/Vazirmatn-Regular.woff2);
 }
 @font-face {
-  font-family: "Tahoma Bold";
-  src: url(Fonts/tahomabd.ttf);
+  font-family: "Vazir Bold";
+  src: url(Fonts/Vazirmatn-Bold.ttf);
 }
 
 .container {
@@ -47,7 +47,7 @@ a {
 /* Header */
 
 .header {
-  font-family: "Tahoma Bold";
+  font-family: "Vazir Bold";
   box-shadow: 0 0 2rem rgba(0, 0, 0, 30%);
 }
 .header-wrapper {
@@ -97,9 +97,10 @@ a {
 }
 .hero {
   text-align: center;
+  margin-top: 6rem;
 }
 .hero__title {
-  font-family: "Tahoma Bold";
+  font-family: "Vazir Bold";
   color: var(--secondary-color);
   max-width: 59rem;
   font-size: 6rem;
