@@ -76,7 +76,7 @@ a {
 }
 .header-menu__link--active {
   border-bottom: 0.2rem solid var(--primary-color);
-  padding-bottom: 0.3rem;
+  padding-bottom: 0.8rem;
 }
 .header__link {
   background-color: var(--secondary-color);
@@ -89,4 +89,23 @@ a {
   background-color: transparent;
   color: var(--secondary-color);
   border: 0.2rem solid var(--secondary-color);
+}
+
+/* Hero */
+
+.main {
+}
+.hero {
+  text-align: center;
+}
+.hero__title {
+  font-family: "Tahoma Bold";
+  color: var(--secondary-color);
+  max-width: 59rem;
+  font-size: 6rem;
+  margin: 0 auto;
+}
+.hero__caption {
+}
+.hero__link {
 }
