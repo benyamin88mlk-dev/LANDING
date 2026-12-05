@@ -91,3 +91,46 @@ a {
   color: var(--secondary-color);
   border: 0.2rem solid var(--secondary-color);
 }
+
+/* Hero */
+
+.main {
+}
+.hero {
+  display: flex;
+  margin-top: 6rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10rem;
+}
+.hero-content {
+  text-align: center;
+}
+.hero__title {
+  font-family: "Vazir Bold";
+  color: var(--secondary-color);
+  max-width: 59rem;
+  font-size: 6rem;
+  margin: 0 auto;
+}
+.hero__caption {
+  font-size: 1.8rem;
+  color: var(--secondary-color);
+  margin-bottom: 5rem;
+}
+.hero__link {
+  background-color: var(--primary-color);
+  padding: 1.5rem 2rem;
+  color: #fff;
+  border-radius: 3rem;
+  transition: all 120ms ease-in;
+}
+.hero__link:hover {
+  background-color: transparent;
+  color: var(--secondary-color);
+  border: 0.2rem solid var(--primary-color);
+}
+.hero__banner {
+  width: 90rem;
+  border-radius: 3rem;
+}
