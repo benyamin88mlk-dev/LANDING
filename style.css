@@ -216,6 +216,8 @@ a {
 .footer {
   background-color: var(--secondary-color);
   color: #fff;
+  margin-top: 8rem;
+  padding-bottom: 2rem;
 }
 .footer-wrapper {
   display: flex;
