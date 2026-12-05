@@ -32,7 +32,7 @@ body {
 }
 
 .container {
-  width: 80%;
+  width: 1370px;
   padding-right: 15px;
   padding-left: 15px;
   margin-right: auto;
@@ -162,7 +162,7 @@ a {
   padding: 4rem 6rem;
 }
 .service-icon__box {
-  background-color: rgb(118, 198, 233);
+  background-color: #76c6e9;
   border-radius: 100%;
   display: flex;
   align-items: center;
@@ -180,4 +180,33 @@ a {
 }
 .service__caption {
   max-width: 21rem;
+}
+
+/* About */
+
+.about {
+  margin-top: 10rem;
+}
+.about-content {
+  background-color: #a8e5ff;
+  border-radius: 2rem;
+  padding: 2rem;
+  position: relative;
+  z-index: 6;
+  overflow: hidden;
+}
+.about__title {
+  font-size: 3rem;
+  font-family: "Vazir Bold";
+  color: var(--secondary-color);
+  margin: 0;
+}
+.about__caption {
+}
+.about__shape {
+  position: absolute;
+  z-index: -1;
+  bottom: -16.5rem;
+  right: 0;
+  height: 30rem;
 }
